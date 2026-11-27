@@ -1,0 +1,2 @@
+﻿NAME          STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+rustfs-data   Bound    pvc-cd4a20f9-8aa7-4b9d-92b8-19c33d12a59e   8Gi        RWO            hostpath       <unset>                 104s

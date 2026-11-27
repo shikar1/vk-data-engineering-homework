@@ -1,0 +1,8 @@
+*
+!devops-lab/
+!devops-lab/mapreduce.py
+!devops-lab/results-20261021-165303-339/
+!devops-lab/results-20261021-165303-339/pairs.csv
+!kubernetes-lab/
+!kubernetes-lab/Dockerfile
+!kubernetes-lab/worker.py

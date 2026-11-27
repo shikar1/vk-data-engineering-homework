@@ -1,0 +1,1 @@
+Error from server (Forbidden): error when creating "kubernetes-lab/logs/quota-second.yaml": pods "quota-second" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=400m, used: requests.cpu=400m, limited: requests.cpu=600m

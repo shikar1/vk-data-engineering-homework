@@ -1,0 +1,12 @@
+﻿[pod/pairs-reduce-s7zqf/worker] VERIFIED_FULL_PAIRS=True MATCHED=5158 WITHOUT_SKILLS=1624 UNIQUE_PAIRS=20454
+[pod/pairs-reduce-s7zqf/worker] TOP10 docker + kubernetes: 1251
+[pod/pairs-reduce-s7zqf/worker] TOP10 docker + linux: 1208
+[pod/pairs-reduce-s7zqf/worker] TOP10 kubernetes + linux: 1162
+[pod/pairs-reduce-s7zqf/worker] TOP10 ansible + linux: 871
+[pod/pairs-reduce-s7zqf/worker] TOP10 devops + linux: 842
+[pod/pairs-reduce-s7zqf/worker] TOP10 devops + kubernetes: 816
+[pod/pairs-reduce-s7zqf/worker] TOP10 devops + docker: 813
+[pod/pairs-reduce-s7zqf/worker] TOP10 ansible + docker: 786
+[pod/pairs-reduce-s7zqf/worker] TOP10 ansible + kubernetes: 772
+[pod/pairs-reduce-s7zqf/worker] TOP10 linux + python: 738
+[pod/pairs-reduce-s7zqf/worker] CGROUP_MEMORY_PEAK_BYTES=56602624 CGROUP_MEMORY_PEAK_MIB=53.98

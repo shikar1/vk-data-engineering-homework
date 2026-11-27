@@ -1,0 +1,10 @@
+﻿[pod/split-source-srgfg/worker] SPLIT_PROGRESS=50000 MATCHED=1079
+[pod/split-source-srgfg/worker] SPLIT_PROGRESS=100000 MATCHED=2253
+[pod/split-source-srgfg/worker] SPLIT_PROGRESS=150000 MATCHED=3539
+[pod/split-source-srgfg/worker] SPLIT_PROGRESS=200000 MATCHED=4509
+[pod/split-source-srgfg/worker] SHARD=0 BYTES=5215537
+[pod/split-source-srgfg/worker] SHARD=1 BYTES=5188591
+[pod/split-source-srgfg/worker] SHARD=2 BYTES=5224857
+[pod/split-source-srgfg/worker] SHARD=3 BYTES=5268752
+[pod/split-source-srgfg/worker] SOURCE_TOTAL=229388 SOURCE_MATCHED=5158
+[pod/split-source-srgfg/worker] CGROUP_MEMORY_PEAK_BYTES=74719232 CGROUP_MEMORY_PEAK_MIB=71.26

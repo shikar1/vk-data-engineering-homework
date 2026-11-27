@@ -1,0 +1,47 @@
+﻿[pod/pairs-adjusted-l2cbj/worker] PROGRESS: 50000 records; 1079 matched
+[pod/pairs-adjusted-l2cbj/worker] PROGRESS: 100000 records; 2253 matched
+[pod/pairs-adjusted-l2cbj/worker] PROGRESS: 150000 records; 3539 matched
+[pod/pairs-adjusted-l2cbj/worker] PROGRESS: 200000 records; 4509 matched
+[pod/pairs-adjusted-l2cbj/worker] 
+[pod/pairs-adjusted-l2cbj/worker] skills.csv: 1401 rows; 28336 occurrences; S3 read-back OK
+[pod/pairs-adjusted-l2cbj/worker]   linux: 2190
+[pod/pairs-adjusted-l2cbj/worker]   kubernetes: 1862
+[pod/pairs-adjusted-l2cbj/worker]   docker: 1850
+[pod/pairs-adjusted-l2cbj/worker]   devops: 1319
+[pod/pairs-adjusted-l2cbj/worker]   ansible: 1252
+[pod/pairs-adjusted-l2cbj/worker]   python: 1058
+[pod/pairs-adjusted-l2cbj/worker]   ci/cd: 1044
+[pod/pairs-adjusted-l2cbj/worker]   bash: 925
+[pod/pairs-adjusted-l2cbj/worker]   postgresql: 892
+[pod/pairs-adjusted-l2cbj/worker]   grafana: 830
+[pod/pairs-adjusted-l2cbj/worker] 
+[pod/pairs-adjusted-l2cbj/worker] pairs.csv: 20454 rows; 134651 occurrences; S3 read-back OK
+[pod/pairs-adjusted-l2cbj/worker]   docker + kubernetes: 1251
+[pod/pairs-adjusted-l2cbj/worker]   docker + linux: 1208
+[pod/pairs-adjusted-l2cbj/worker]   kubernetes + linux: 1162
+[pod/pairs-adjusted-l2cbj/worker]   ansible + linux: 871
+[pod/pairs-adjusted-l2cbj/worker]   devops + linux: 842
+[pod/pairs-adjusted-l2cbj/worker]   devops + kubernetes: 816
+[pod/pairs-adjusted-l2cbj/worker]   devops + docker: 813
+[pod/pairs-adjusted-l2cbj/worker]   ansible + docker: 786
+[pod/pairs-adjusted-l2cbj/worker]   ansible + kubernetes: 772
+[pod/pairs-adjusted-l2cbj/worker]   linux + python: 738
+[pod/pairs-adjusted-l2cbj/worker] 
+[pod/pairs-adjusted-l2cbj/worker] triples.csv: 144024 rows; 506549 occurrences; S3 read-back OK
+[pod/pairs-adjusted-l2cbj/worker]   docker + kubernetes + linux: 804
+[pod/pairs-adjusted-l2cbj/worker]   devops + docker + kubernetes: 585
+[pod/pairs-adjusted-l2cbj/worker]   ansible + docker + kubernetes: 552
+[pod/pairs-adjusted-l2cbj/worker]   ansible + docker + linux: 546
+[pod/pairs-adjusted-l2cbj/worker]   devops + docker + linux: 542
+[pod/pairs-adjusted-l2cbj/worker]   ansible + kubernetes + linux: 532
+[pod/pairs-adjusted-l2cbj/worker]   devops + kubernetes + linux: 526
+[pod/pairs-adjusted-l2cbj/worker]   ci/cd + docker + kubernetes: 435
+[pod/pairs-adjusted-l2cbj/worker]   bash + linux + python: 414
+[pod/pairs-adjusted-l2cbj/worker]   docker + grafana + kubernetes: 412
+[pod/pairs-adjusted-l2cbj/worker] 
+[pod/pairs-adjusted-l2cbj/worker] TOTAL: 229388
+[pod/pairs-adjusted-l2cbj/worker] MATCHED: 5158
+[pod/pairs-adjusted-l2cbj/worker] WITHOUT_SKILLS: 1624
+[pod/pairs-adjusted-l2cbj/worker] RESULT: s3://hh-lake/mapreduce/devops/20261127T223456851876Z/
+[pod/pairs-adjusted-l2cbj/worker] VERIFIED: all output objects downloaded and checked
+[pod/pairs-adjusted-l2cbj/worker] CGROUP_MEMORY_PEAK_BYTES=194977792 CGROUP_MEMORY_PEAK_MIB=185.95

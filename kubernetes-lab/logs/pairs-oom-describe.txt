@@ -1,0 +1,45 @@
+﻿Name:             pairs-oom
+Namespace:        hw-k8s
+Selector:         batch.kubernetes.io/controller-uid=0035631a-0bd6-4761-87ed-d4c8ac6fe95f
+Labels:           batch.kubernetes.io/controller-uid=0035631a-0bd6-4761-87ed-d4c8ac6fe95f
+                  batch.kubernetes.io/job-name=pairs-oom
+                  controller-uid=0035631a-0bd6-4761-87ed-d4c8ac6fe95f
+                  job-name=pairs-oom
+Annotations:      <none>
+Parallelism:      1
+Completions:      1
+Completion Mode:  NonIndexed
+Suspend:          false
+Backoff Limit:    0
+Start Time:       Sat, 28 Nov 2026 01:33:17 +0300
+Pods Statuses:    0 Active (0 Ready) / 0 Succeeded / 1 Failed
+Pod Template:
+  Labels:  batch.kubernetes.io/controller-uid=0035631a-0bd6-4761-87ed-d4c8ac6fe95f
+           batch.kubernetes.io/job-name=pairs-oom
+           controller-uid=0035631a-0bd6-4761-87ed-d4c8ac6fe95f
+           job-name=pairs-oom
+  Containers:
+   worker:
+    Image:      hh-k8s:local
+    Port:       <none>
+    Host Port:  <none>
+    Args:
+      single
+    Limits:
+      cpu:     1
+      memory:  96Mi
+    Requests:
+      cpu:     200m
+      memory:  64Mi
+    Environment Variables from:
+      rustfs-keys  Secret  Optional: false
+    Environment:   <none>
+    Mounts:        <none>
+  Volumes:         <none>
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Events:
+  Type     Reason                Age   From            Message
+  ----     ------                ----  ----            -------
+  Normal   SuccessfulCreate      31s   job-controller  Created pod: pairs-oom-2dqsd
+  Warning  BackoffLimitExceeded  1s    job-controller  Job has reached the specified backoff limit
