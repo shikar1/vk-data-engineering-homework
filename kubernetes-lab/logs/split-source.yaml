@@ -1,0 +1,22 @@
+﻿
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: split-source
+  namespace: hw-k8s
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: worker
+          image: hh-k8s:local
+          imagePullPolicy: Never
+          args: [split]
+          envFrom:
+            - secretRef: {name: rustfs-keys}
+          resources:
+            requests: {cpu: "200m", memory: "128Mi"}
+            limits: {cpu: "1000m", memory: "512Mi"}
+

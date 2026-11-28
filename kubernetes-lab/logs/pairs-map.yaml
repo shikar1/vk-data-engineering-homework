@@ -1,0 +1,25 @@
+﻿
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: pairs-map
+  namespace: hw-k8s
+spec:
+  completions: 4
+  parallelism: 4
+  completionMode: Indexed
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: worker
+          image: hh-k8s:local
+          imagePullPolicy: Never
+          args: [map]
+          envFrom:
+            - secretRef: {name: rustfs-keys}
+          resources:
+            requests: {cpu: "200m", memory: "128Mi"}
+            limits: {cpu: "1000m", memory: "512Mi"}
+

@@ -1,0 +1,77 @@
+﻿LAST SEEN   TYPE      REASON                  OBJECT                              MESSAGE
+17m         Normal    ScalingReplicaSet       deployment/rustfs                   Scaled up replica set rustfs-79f6b75fdc from 0 to 1
+17m         Normal    SuccessfulCreate        replicaset/rustfs-79f6b75fdc        Created pod: rustfs-79f6b75fdc-cnxrj
+17m         Normal    ExternalProvisioning    persistentvolumeclaim/rustfs-data   Waiting for a volume to be created either by the external provisioner 'docker.io/hostpath' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+17m         Normal    Provisioning            persistentvolumeclaim/rustfs-data   External provisioner is provisioning volume for claim "hw-k8s/rustfs-data"
+17m         Normal    ProvisioningSucceeded   persistentvolumeclaim/rustfs-data   Successfully provisioned volume pvc-cd4a20f9-8aa7-4b9d-92b8-19c33d12a59e
+17m         Normal    Scheduled               pod/rustfs-79f6b75fdc-cnxrj         Successfully assigned hw-k8s/rustfs-79f6b75fdc-cnxrj to docker-desktop
+17m         Warning   FailedScheduling        pod/rustfs-79f6b75fdc-cnxrj         0/1 nodes are available: pod has unbound immediate PersistentVolumeClaims. not found
+17m         Normal    Pulling                 pod/rustfs-79f6b75fdc-cnxrj         Pulling image "rustfs/rustfs:latest"
+16m         Normal    Pulled                  pod/rustfs-79f6b75fdc-cnxrj         Successfully pulled image "rustfs/rustfs:latest" in 1m33.018s (1m33.018s including waiting). Image size: 139378235 bytes.
+15m         Normal    Created                 pod/rustfs-79f6b75fdc-cnxrj         Created container: rustfs
+15m         Normal    Started                 pod/rustfs-79f6b75fdc-cnxrj         Started container rustfs
+14m         Normal    Scheduled               pod/copy-source-tl5nr               Successfully assigned hw-k8s/copy-source-tl5nr to docker-desktop
+14m         Normal    SuccessfulCreate        job/copy-source                     Created pod: copy-source-tl5nr
+14m         Normal    Pulled                  pod/copy-source-tl5nr               Container image "hh-k8s:local" already present on machine
+14m         Normal    Created                 pod/copy-source-tl5nr               Created container: worker
+14m         Normal    Started                 pod/copy-source-tl5nr               Started container worker
+8m14s       Normal    Completed               job/copy-source                     Job completed
+8m10s       Normal    Scheduled               pod/split-source-srgfg              Successfully assigned hw-k8s/split-source-srgfg to docker-desktop
+8m10s       Normal    SuccessfulCreate        job/split-source                    Created pod: split-source-srgfg
+8m6s        Normal    Pulled                  pod/split-source-srgfg              Container image "hh-k8s:local" already present on machine
+8m3s        Normal    Created                 pod/split-source-srgfg              Created container: worker
+8m2s        Normal    Started                 pod/split-source-srgfg              Started container worker
+6m28s       Normal    Completed               job/split-source                    Job completed
+6m25s       Normal    Scheduled               pod/pairs-map-0-qrlr9               Successfully assigned hw-k8s/pairs-map-0-qrlr9 to docker-desktop
+6m25s       Normal    SuccessfulCreate        job/pairs-map                       Created pod: pairs-map-3-lmt7t
+6m25s       Normal    SuccessfulCreate        job/pairs-map                       Created pod: pairs-map-1-b4c7b
+6m25s       Normal    SuccessfulCreate        job/pairs-map                       Created pod: pairs-map-2-rctls
+6m25s       Normal    SuccessfulCreate        job/pairs-map                       Created pod: pairs-map-0-qrlr9
+6m25s       Normal    Scheduled               pod/pairs-map-1-b4c7b               Successfully assigned hw-k8s/pairs-map-1-b4c7b to docker-desktop
+6m25s       Normal    Scheduled               pod/pairs-map-3-lmt7t               Successfully assigned hw-k8s/pairs-map-3-lmt7t to docker-desktop
+6m25s       Normal    Scheduled               pod/pairs-map-2-rctls               Successfully assigned hw-k8s/pairs-map-2-rctls to docker-desktop
+6m21s       Normal    Pulled                  pod/pairs-map-2-rctls               Container image "hh-k8s:local" already present on machine
+6m21s       Normal    Pulled                  pod/pairs-map-0-qrlr9               Container image "hh-k8s:local" already present on machine
+6m20s       Normal    Pulled                  pod/pairs-map-1-b4c7b               Container image "hh-k8s:local" already present on machine
+6m20s       Normal    Pulled                  pod/pairs-map-3-lmt7t               Container image "hh-k8s:local" already present on machine
+6m19s       Normal    Created                 pod/pairs-map-1-b4c7b               Created container: worker
+6m19s       Normal    Created                 pod/pairs-map-2-rctls               Created container: worker
+6m19s       Normal    Started                 pod/pairs-map-0-qrlr9               Started container worker
+6m19s       Normal    Created                 pod/pairs-map-0-qrlr9               Created container: worker
+6m18s       Normal    Started                 pod/pairs-map-2-rctls               Started container worker
+6m18s       Normal    Started                 pod/pairs-map-1-b4c7b               Started container worker
+6m18s       Normal    Created                 pod/pairs-map-3-lmt7t               Created container: worker
+6m16s       Normal    Started                 pod/pairs-map-3-lmt7t               Started container worker
+6m7s        Normal    Completed               job/pairs-map                       Job completed
+6m5s        Normal    Scheduled               pod/pairs-reduce-s7zqf              Successfully assigned hw-k8s/pairs-reduce-s7zqf to docker-desktop
+6m5s        Normal    SuccessfulCreate        job/pairs-reduce                    Created pod: pairs-reduce-s7zqf
+6m3s        Normal    Started                 pod/pairs-reduce-s7zqf              Started container worker
+6m3s        Normal    Pulled                  pod/pairs-reduce-s7zqf              Container image "hh-k8s:local" already present on machine
+6m3s        Normal    Created                 pod/pairs-reduce-s7zqf              Created container: worker
+5m58s       Normal    Completed               job/pairs-reduce                    Job completed
+5m57s       Normal    SuccessfulCreate        job/pairs-oom                       Created pod: pairs-oom-2dqsd
+5m57s       Normal    Scheduled               pod/pairs-oom-2dqsd                 Successfully assigned hw-k8s/pairs-oom-2dqsd to docker-desktop
+5m55s       Normal    Pulled                  pod/pairs-oom-2dqsd                 Container image "hh-k8s:local" already present on machine
+5m55s       Normal    Created                 pod/pairs-oom-2dqsd                 Created container: worker
+5m55s       Normal    Started                 pod/pairs-oom-2dqsd                 Started container worker
+5m27s       Warning   BackoffLimitExceeded    job/pairs-oom                       Job has reached the specified backoff limit
+5m26s       Normal    Scheduled               pod/pairs-baseline-plvjn            Successfully assigned hw-k8s/pairs-baseline-plvjn to docker-desktop
+5m26s       Normal    SuccessfulCreate        job/pairs-baseline                  Created pod: pairs-baseline-plvjn
+5m25s       Normal    Pulled                  pod/pairs-baseline-plvjn            Container image "hh-k8s:local" already present on machine
+5m24s       Normal    Started                 pod/pairs-baseline-plvjn            Started container worker
+5m24s       Normal    Created                 pod/pairs-baseline-plvjn            Created container: worker
+4m48s       Normal    Completed               job/pairs-baseline                  Job completed
+4m47s       Normal    Scheduled               pod/pairs-adjusted-l2cbj            Successfully assigned hw-k8s/pairs-adjusted-l2cbj to docker-desktop
+4m47s       Normal    SuccessfulCreate        job/pairs-adjusted                  Created pod: pairs-adjusted-l2cbj
+4m46s       Normal    Pulled                  pod/pairs-adjusted-l2cbj            Container image "hh-k8s:local" already present on machine
+4m45s       Normal    Created                 pod/pairs-adjusted-l2cbj            Created container: worker
+4m45s       Normal    Started                 pod/pairs-adjusted-l2cbj            Started container worker
+4m8s        Normal    Completed               job/pairs-adjusted                  Job completed
+39s         Normal    Scheduled               pod/cpu-holder                      Successfully assigned hw-k8s/cpu-holder to docker-desktop
+38s         Normal    Started                 pod/cpu-holder                      Started container wait
+38s         Normal    Created                 pod/cpu-holder                      Created container: wait
+38s         Normal    Pulled                  pod/cpu-holder                      Container image "hh-k8s:local" already present on machine
+36s         Warning   FailedScheduling        pod/cpu-waiter                      0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 Insufficient cpu.
+21s         Warning   FailedScheduling        pod/cpu-preemptor                   0/1 nodes are available: 1 Insufficient cpu.
+21s         Normal    Killing                 pod/cpu-holder                      Stopping container wait
+21s         Normal    Preempted               pod/cpu-holder                      Preempted by pod c1cfd1dc-42ef-4df0-a674-e0bd7d69b1b3 on node docker-desktop

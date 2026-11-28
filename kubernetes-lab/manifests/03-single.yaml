@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: pairs-oom
+  namespace: hw-k8s
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: worker
+          image: hh-k8s:local
+          imagePullPolicy: Never
+          args: [single]
+          envFrom:
+            - secretRef: {name: rustfs-keys}
+          resources:
+            requests: {cpu: "200m", memory: "64Mi"}
+            limits: {cpu: "1000m", memory: "96Mi"}

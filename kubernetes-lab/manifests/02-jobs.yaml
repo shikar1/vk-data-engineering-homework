@@ -1,0 +1,89 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: copy-source
+  namespace: hw-k8s
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: worker
+          image: hh-k8s:local
+          imagePullPolicy: Never
+          args: [copy]
+          envFrom:
+            - secretRef: {name: rustfs-keys}
+          env:
+            - {name: S3_ENDPOINT, value: "http://rustfs:9000"}
+            - {name: OLD_S3_ENDPOINT, value: "http://host.docker.internal:9000"}
+          resources:
+            requests: {cpu: "200m", memory: "128Mi"}
+            limits: {cpu: "1000m", memory: "512Mi"}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: split-source
+  namespace: hw-k8s
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: worker
+          image: hh-k8s:local
+          imagePullPolicy: Never
+          args: [split]
+          envFrom:
+            - secretRef: {name: rustfs-keys}
+          resources:
+            requests: {cpu: "200m", memory: "128Mi"}
+            limits: {cpu: "1000m", memory: "512Mi"}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: pairs-map
+  namespace: hw-k8s
+spec:
+  completions: 4
+  parallelism: 4
+  completionMode: Indexed
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: worker
+          image: hh-k8s:local
+          imagePullPolicy: Never
+          args: [map]
+          envFrom:
+            - secretRef: {name: rustfs-keys}
+          resources:
+            requests: {cpu: "200m", memory: "128Mi"}
+            limits: {cpu: "1000m", memory: "512Mi"}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: pairs-reduce
+  namespace: hw-k8s
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: worker
+          image: hh-k8s:local
+          imagePullPolicy: Never
+          args: [reduce]
+          envFrom:
+            - secretRef: {name: rustfs-keys}
+          resources:
+            requests: {cpu: "200m", memory: "128Mi"}
+            limits: {cpu: "1000m", memory: "512Mi"}

@@ -1,0 +1,66 @@
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: hw-low
+value: 100
+globalDefault: false
+description: "Low priority resource holder for the scheduling experiment"
+---
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: hw-high
+value: 1000
+globalDefault: false
+description: "High priority preemptor for the scheduling experiment"
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: cpu-holder
+  namespace: hw-k8s
+spec:
+  priorityClassName: hw-low
+  restartPolicy: Never
+  containers:
+    - name: wait
+      image: hh-k8s:local
+      imagePullPolicy: Never
+      command: [python, -c, "import time; time.sleep(1800)"]
+      resources:
+        requests: {cpu: "SCHED_CPU", memory: "32Mi"}
+        limits: {cpu: "SCHED_CPU", memory: "128Mi"}
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: cpu-waiter
+  namespace: hw-k8s
+spec:
+  priorityClassName: hw-low
+  restartPolicy: Never
+  containers:
+    - name: wait
+      image: hh-k8s:local
+      imagePullPolicy: Never
+      command: [python, -c, "import time; time.sleep(1800)"]
+      resources:
+        requests: {cpu: "SCHED_CPU", memory: "32Mi"}
+        limits: {cpu: "SCHED_CPU", memory: "128Mi"}
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: cpu-preemptor
+  namespace: hw-k8s
+spec:
+  priorityClassName: hw-high
+  restartPolicy: Never
+  containers:
+    - name: wait
+      image: hh-k8s:local
+      imagePullPolicy: Never
+      command: [python, -c, "import time; time.sleep(1800)"]
+      resources:
+        requests: {cpu: "SCHED_CPU", memory: "32Mi"}
+        limits: {cpu: "SCHED_CPU", memory: "128Mi"}

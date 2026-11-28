@@ -1,0 +1,3 @@
+﻿[pod/copy-source-tl5nr/worker] SOURCE_BYTES=847619384
+[pod/copy-source-tl5nr/worker] COPIED_BYTES=847619384
+[pod/copy-source-tl5nr/worker] CGROUP_MEMORY_PEAK_BYTES=125644800 CGROUP_MEMORY_PEAK_MIB=119.82
