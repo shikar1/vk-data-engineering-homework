@@ -1,0 +1,14 @@
+[
+  {
+    "salary_status": "included",
+    "count": 1037
+  },
+  {
+    "salary_status": "missing_salary",
+    "count": 4047
+  },
+  {
+    "salary_status": "other_currency",
+    "count": 74
+  }
+]

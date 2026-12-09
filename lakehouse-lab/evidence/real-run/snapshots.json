@@ -1,0 +1,137 @@
+[
+  {
+    "committed_at": "2026-12-09 02:15:43.400000",
+    "snapshot_id": 3961640410762115272,
+    "parent_id": null,
+    "operation": "append",
+    "manifest_list": "file:///runs/20261209-051151-212/warehouse/gold/stacks/metadata/snap-3961640410762115272-0-8ddbdeee-aa0e-4b9b-bccf-7c8da26a6b37.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "793558"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "165879"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "165879"
+      ],
+      [
+        "total-files-size",
+        "793558"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 02:15:47.562000",
+    "snapshot_id": 1585378290524615642,
+    "parent_id": 3961640410762115272,
+    "operation": "delete",
+    "manifest_list": "file:///runs/20261209-051151-212/warehouse/gold/stacks/metadata/snap-1585378290524615642-0-83067a10-cd58-4194-8649-c3949c75c0f2.avro",
+    "summary": [
+      [
+        "removed-files-size",
+        "793558"
+      ],
+      [
+        "deleted-data-files",
+        "1"
+      ],
+      [
+        "deleted-records",
+        "165879"
+      ],
+      [
+        "total-data-files",
+        "0"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "0"
+      ],
+      [
+        "total-files-size",
+        "0"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 02:15:47.864000",
+    "snapshot_id": 8562538508076703588,
+    "parent_id": 1585378290524615642,
+    "operation": "append",
+    "manifest_list": "file:///runs/20261209-051151-212/warehouse/gold/stacks/metadata/snap-8562538508076703588-0-1f2ff27b-145d-4cf6-82a3-330b6d5d17bb.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "797780"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "165879"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "165879"
+      ],
+      [
+        "total-files-size",
+        "797780"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  }
+]

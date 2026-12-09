@@ -1,0 +1,5 @@
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+pyarrow==19.0.1
+pydantic==2.11.7
+pyspark==3.5.5
+reportlab==4.4.3

@@ -1,0 +1,6 @@
+Synthetic integration PASS: 51 Bronze rows, 50 Silver rows, 9 stacks, 2 new medians.
+Exact synthetic medians PASS: terraform 174000, docker 117000, linux 123000.
+Real pipeline PASS: 229388 Bronze rows, 5158 Silver rows, 165879 Gold stacks.
+Full HW3 comparison PASS: zero frequency/compatible salary differences.
+Spark SQL full comparison PASS for both snapshots.
+Archive restored in a separate directory: 516 file hashes and all Iceberg tables verified.
