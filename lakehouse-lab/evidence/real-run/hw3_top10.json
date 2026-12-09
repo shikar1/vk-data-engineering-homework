@@ -1,0 +1,482 @@
+[
+  {
+    "size": 1,
+    "rank": 1,
+    "stack": [
+      "linux"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 2190,
+    "new_vacancies": 2190,
+    "hw3_median": 200000.0,
+    "new_unmasked_median": 200000.0,
+    "salary_count_hw3": 365,
+    "salary_count_new": 455,
+    "median_at_30": 200000.0
+  },
+  {
+    "size": 1,
+    "rank": 2,
+    "stack": [
+      "kubernetes"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 1862,
+    "new_vacancies": 1862,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 250000.0,
+    "salary_count_hw3": 294,
+    "salary_count_new": 367,
+    "median_at_30": 250000.0
+  },
+  {
+    "size": 1,
+    "rank": 3,
+    "stack": [
+      "docker"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 1850,
+    "new_vacancies": 1850,
+    "hw3_median": 215000.0,
+    "new_unmasked_median": 210000.0,
+    "salary_count_hw3": 355,
+    "salary_count_new": 438,
+    "median_at_30": 210000.0
+  },
+  {
+    "size": 1,
+    "rank": 4,
+    "stack": [
+      "devops"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 1319,
+    "new_vacancies": 1319,
+    "hw3_median": 200000.0,
+    "new_unmasked_median": 204400.0,
+    "salary_count_hw3": 254,
+    "salary_count_new": 324,
+    "median_at_30": 204400.0
+  },
+  {
+    "size": 1,
+    "rank": 5,
+    "stack": [
+      "ansible"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 1252,
+    "new_vacancies": 1252,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 250000.0,
+    "salary_count_hw3": 200,
+    "salary_count_new": 245,
+    "median_at_30": 250000.0
+  },
+  {
+    "size": 1,
+    "rank": 6,
+    "stack": [
+      "python"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 1058,
+    "new_vacancies": 1058,
+    "hw3_median": 225000.0,
+    "new_unmasked_median": 200000.0,
+    "salary_count_hw3": 146,
+    "salary_count_new": 206,
+    "median_at_30": 200000.0
+  },
+  {
+    "size": 1,
+    "rank": 7,
+    "stack": [
+      "ci/cd"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 1044,
+    "new_vacancies": 1044,
+    "hw3_median": 225000.0,
+    "new_unmasked_median": 217500.0,
+    "salary_count_hw3": 153,
+    "salary_count_new": 202,
+    "median_at_30": 217500.0
+  },
+  {
+    "size": 1,
+    "rank": 8,
+    "stack": [
+      "bash"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 925,
+    "new_vacancies": 925,
+    "hw3_median": 240000.0,
+    "new_unmasked_median": 200000.0,
+    "salary_count_hw3": 159,
+    "salary_count_new": 211,
+    "median_at_30": 200000.0
+  },
+  {
+    "size": 1,
+    "rank": 9,
+    "stack": [
+      "postgresql"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 892,
+    "new_vacancies": 892,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 225000.0,
+    "salary_count_hw3": 199,
+    "salary_count_new": 234,
+    "median_at_30": 225000.0
+  },
+  {
+    "size": 1,
+    "rank": 10,
+    "stack": [
+      "grafana"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 830,
+    "new_vacancies": 830,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 230000.0,
+    "salary_count_hw3": 172,
+    "salary_count_new": 213,
+    "median_at_30": 230000.0
+  },
+  {
+    "size": 2,
+    "rank": 1,
+    "stack": [
+      "docker",
+      "kubernetes"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 1251,
+    "new_vacancies": 1251,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 250000.0,
+    "salary_count_hw3": 232,
+    "salary_count_new": 284,
+    "median_at_30": 250000.0
+  },
+  {
+    "size": 2,
+    "rank": 2,
+    "stack": [
+      "docker",
+      "linux"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 1208,
+    "new_vacancies": 1208,
+    "hw3_median": 215000.0,
+    "new_unmasked_median": 200000.0,
+    "salary_count_hw3": 247,
+    "salary_count_new": 302,
+    "median_at_30": 200000.0
+  },
+  {
+    "size": 2,
+    "rank": 3,
+    "stack": [
+      "kubernetes",
+      "linux"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 1162,
+    "new_vacancies": 1162,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 237075.0,
+    "salary_count_hw3": 200,
+    "salary_count_new": 250,
+    "median_at_30": 237075.0
+  },
+  {
+    "size": 2,
+    "rank": 4,
+    "stack": [
+      "ansible",
+      "linux"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 871,
+    "new_vacancies": 871,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 216250.0,
+    "salary_count_hw3": 141,
+    "salary_count_new": 174,
+    "median_at_30": 216250.0
+  },
+  {
+    "size": 2,
+    "rank": 5,
+    "stack": [
+      "devops",
+      "linux"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 842,
+    "new_vacancies": 842,
+    "hw3_median": 200000.0,
+    "new_unmasked_median": 200000.0,
+    "salary_count_hw3": 182,
+    "salary_count_new": 222,
+    "median_at_30": 200000.0
+  },
+  {
+    "size": 2,
+    "rank": 6,
+    "stack": [
+      "devops",
+      "kubernetes"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 816,
+    "new_vacancies": 816,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 250000.0,
+    "salary_count_hw3": 153,
+    "salary_count_new": 195,
+    "median_at_30": 250000.0
+  },
+  {
+    "size": 2,
+    "rank": 7,
+    "stack": [
+      "devops",
+      "docker"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 813,
+    "new_vacancies": 813,
+    "hw3_median": 210000.0,
+    "new_unmasked_median": 208800.0,
+    "salary_count_hw3": 183,
+    "salary_count_new": 235,
+    "median_at_30": 208800.0
+  },
+  {
+    "size": 2,
+    "rank": 8,
+    "stack": [
+      "ansible",
+      "docker"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 786,
+    "new_vacancies": 786,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 250000.0,
+    "salary_count_hw3": 146,
+    "salary_count_new": 171,
+    "median_at_30": 250000.0
+  },
+  {
+    "size": 2,
+    "rank": 9,
+    "stack": [
+      "ansible",
+      "kubernetes"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 772,
+    "new_vacancies": 772,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 250000.0,
+    "salary_count_hw3": 119,
+    "salary_count_new": 152,
+    "median_at_30": 250000.0
+  },
+  {
+    "size": 2,
+    "rank": 10,
+    "stack": [
+      "linux",
+      "python"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 738,
+    "new_vacancies": 738,
+    "hw3_median": 230000.0,
+    "new_unmasked_median": 200000.0,
+    "salary_count_hw3": 109,
+    "salary_count_new": 144,
+    "median_at_30": 200000.0
+  },
+  {
+    "size": 3,
+    "rank": 1,
+    "stack": [
+      "docker",
+      "kubernetes",
+      "linux"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 804,
+    "new_vacancies": 804,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 232450.0,
+    "salary_count_hw3": 162,
+    "salary_count_new": 196,
+    "median_at_30": 232450.0
+  },
+  {
+    "size": 3,
+    "rank": 2,
+    "stack": [
+      "devops",
+      "docker",
+      "kubernetes"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 585,
+    "new_vacancies": 585,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 250000.0,
+    "salary_count_hw3": 129,
+    "salary_count_new": 162,
+    "median_at_30": 250000.0
+  },
+  {
+    "size": 3,
+    "rank": 3,
+    "stack": [
+      "ansible",
+      "docker",
+      "kubernetes"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 552,
+    "new_vacancies": 552,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 250000.0,
+    "salary_count_hw3": 95,
+    "salary_count_new": 115,
+    "median_at_30": 250000.0
+  },
+  {
+    "size": 3,
+    "rank": 4,
+    "stack": [
+      "ansible",
+      "docker",
+      "linux"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 546,
+    "new_vacancies": 546,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 217500.0,
+    "salary_count_hw3": 102,
+    "salary_count_new": 119,
+    "median_at_30": 217500.0
+  },
+  {
+    "size": 3,
+    "rank": 5,
+    "stack": [
+      "devops",
+      "docker",
+      "linux"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 542,
+    "new_vacancies": 542,
+    "hw3_median": 200000.0,
+    "new_unmasked_median": 200000.0,
+    "salary_count_hw3": 132,
+    "salary_count_new": 165,
+    "median_at_30": 200000.0
+  },
+  {
+    "size": 3,
+    "rank": 6,
+    "stack": [
+      "ansible",
+      "kubernetes",
+      "linux"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 532,
+    "new_vacancies": 532,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 250000.0,
+    "salary_count_hw3": 84,
+    "salary_count_new": 107,
+    "median_at_30": 250000.0
+  },
+  {
+    "size": 3,
+    "rank": 7,
+    "stack": [
+      "devops",
+      "kubernetes",
+      "linux"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 526,
+    "new_vacancies": 526,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 250000.0,
+    "salary_count_hw3": 109,
+    "salary_count_new": 136,
+    "median_at_30": 250000.0
+  },
+  {
+    "size": 3,
+    "rank": 8,
+    "stack": [
+      "ci/cd",
+      "docker",
+      "kubernetes"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 435,
+    "new_vacancies": 435,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 240000.0,
+    "salary_count_hw3": 85,
+    "salary_count_new": 101,
+    "median_at_30": 240000.0
+  },
+  {
+    "size": 3,
+    "rank": 9,
+    "stack": [
+      "bash",
+      "linux",
+      "python"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 414,
+    "new_vacancies": 414,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 210000.0,
+    "salary_count_hw3": 62,
+    "salary_count_new": 82,
+    "median_at_30": 210000.0
+  },
+  {
+    "size": 3,
+    "rank": 10,
+    "stack": [
+      "docker",
+      "grafana",
+      "kubernetes"
+    ],
+    "same_top_order": true,
+    "hw3_vacancies": 412,
+    "new_vacancies": 412,
+    "hw3_median": 250000.0,
+    "new_unmasked_median": 250000.0,
+    "salary_count_hw3": 98,
+    "salary_count_new": 117,
+    "median_at_30": 250000.0
+  }
+]

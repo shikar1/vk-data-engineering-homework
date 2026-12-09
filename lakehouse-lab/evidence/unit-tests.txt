@@ -1,0 +1,9 @@
+test_combinations_unordered_without_replacement (test_logic.LogicTests.test_combinations_unordered_without_replacement) ... ok
+test_invalid_is_distinct_from_empty (test_logic.LogicTests.test_invalid_is_distinct_from_empty) ... ok
+test_literal_and_json (test_logic.LogicTests.test_literal_and_json) ... ok
+test_normalization_and_deduplication (test_logic.LogicTests.test_normalization_and_deduplication) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
