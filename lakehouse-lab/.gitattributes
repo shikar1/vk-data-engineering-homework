@@ -1,0 +1,3 @@
+evidence/** -text whitespace=cr-at-eol
+evidence/*.log whitespace=cr-at-eol,-blank-at-eol
+report/*.pdf binary

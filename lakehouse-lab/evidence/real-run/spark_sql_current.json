@@ -1,0 +1,17 @@
+[
+  {
+    "stack_size": 1,
+    "stacks": 1401,
+    "with_median": 77
+  },
+  {
+    "stack_size": 2,
+    "stacks": 20454,
+    "with_median": 550
+  },
+  {
+    "stack_size": 3,
+    "stacks": 144024,
+    "with_median": 1984
+  }
+]

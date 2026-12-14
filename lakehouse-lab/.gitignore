@@ -1,0 +1,9 @@
+runs/
+restore-checks/
+data/
+.venv/
+__pycache__/
+*.zip
+report/preview*/
+report/Nimeeva_Batch_Lakehouse_Status.pdf
+build_report.py

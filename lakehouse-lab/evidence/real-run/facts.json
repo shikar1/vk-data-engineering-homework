@@ -1,0 +1,19 @@
+{
+  "synthetic": false,
+  "source": "/input/source.csv",
+  "source_sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+  "source_bytes": 847619384,
+  "as_of": "2026-12-09",
+  "gross_net_factor": 0.87,
+  "spark_version": "3.5.5",
+  "bronze_rows": 229388,
+  "selected_rows": 5158,
+  "salary_overview": {
+    "hw3_salary_count": 762,
+    "new_salary_count": 1037,
+    "hw3_median": 210000.0,
+    "new_median": 200000.0,
+    "converted_gross_rows": 275
+  },
+  "stack_rows": 165879
+}
