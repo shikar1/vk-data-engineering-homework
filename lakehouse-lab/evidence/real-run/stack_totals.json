@@ -1,0 +1,17 @@
+[
+  {
+    "stack_size": 1,
+    "combinations": 1401,
+    "occurrences": 28336
+  },
+  {
+    "stack_size": 2,
+    "combinations": 20454,
+    "occurrences": 134651
+  },
+  {
+    "stack_size": 3,
+    "combinations": 144024,
+    "occurrences": 506549
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "size": 1,
+    "rank": 1,
+    "stack": [
+      "linux"
+    ],
+    "vacancies": 2190
+  },
+  {
+    "size": 1,
+    "rank": 2,
+    "stack": [
+      "kubernetes"
+    ],
+    "vacancies": 1862
+  },
+  {
+    "size": 1,
+    "rank": 3,
+    "stack": [
+      "docker"
+    ],
+    "vacancies": 1850
+  },
+  {
+    "size": 1,
+    "rank": 4,
+    "stack": [
+      "devops"
+    ],
+    "vacancies": 1319
+  },
+  {
+    "size": 1,
+    "rank": 5,
+    "stack": [
+      "ansible"
+    ],
+    "vacancies": 1252
+  },
+  {
+    "size": 1,
+    "rank": 6,
+    "stack": [
+      "python"
+    ],
+    "vacancies": 1058
+  },
+  {
+    "size": 1,
+    "rank": 7,
+    "stack": [
+      "ci/cd"
+    ],
+    "vacancies": 1044
+  },
+  {
+    "size": 1,
+    "rank": 8,
+    "stack": [
+      "bash"
+    ],
+    "vacancies": 925
+  },
+  {
+    "size": 1,
+    "rank": 9,
+    "stack": [
+      "postgresql"
+    ],
+    "vacancies": 892
+  },
+  {
+    "size": 1,
+    "rank": 10,
+    "stack": [
+      "grafana"
+    ],
+    "vacancies": 830
+  },
+  {
+    "size": 2,
+    "rank": 1,
+    "stack": [
+      "docker",
+      "kubernetes"
+    ],
+    "vacancies": 1251
+  },
+  {
+    "size": 2,
+    "rank": 2,
+    "stack": [
+      "docker",
+      "linux"
+    ],
+    "vacancies": 1208
+  },
+  {
+    "size": 2,
+    "rank": 3,
+    "stack": [
+      "kubernetes",
+      "linux"
+    ],
+    "vacancies": 1162
+  },
+  {
+    "size": 2,
+    "rank": 4,
+    "stack": [
+      "ansible",
+      "linux"
+    ],
+    "vacancies": 871
+  },
+  {
+    "size": 2,
+    "rank": 5,
+    "stack": [
+      "devops",
+      "linux"
+    ],
+    "vacancies": 842
+  },
+  {
+    "size": 2,
+    "rank": 6,
+    "stack": [
+      "devops",
+      "kubernetes"
+    ],
+    "vacancies": 816
+  },
+  {
+    "size": 2,
+    "rank": 7,
+    "stack": [
+      "devops",
+      "docker"
+    ],
+    "vacancies": 813
+  },
+  {
+    "size": 2,
+    "rank": 8,
+    "stack": [
+      "ansible",
+      "docker"
+    ],
+    "vacancies": 786
+  },
+  {
+    "size": 2,
+    "rank": 9,
+    "stack": [
+      "ansible",
+      "kubernetes"
+    ],
+    "vacancies": 772
+  },
+  {
+    "size": 2,
+    "rank": 10,
+    "stack": [
+      "linux",
+      "python"
+    ],
+    "vacancies": 738
+  },
+  {
+    "size": 3,
+    "rank": 1,
+    "stack": [
+      "docker",
+      "kubernetes",
+      "linux"
+    ],
+    "vacancies": 804
+  },
+  {
+    "size": 3,
+    "rank": 2,
+    "stack": [
+      "devops",
+      "docker",
+      "kubernetes"
+    ],
+    "vacancies": 585
+  },
+  {
+    "size": 3,
+    "rank": 3,
+    "stack": [
+      "ansible",
+      "docker",
+      "kubernetes"
+    ],
+    "vacancies": 552
+  },
+  {
+    "size": 3,
+    "rank": 4,
+    "stack": [
+      "ansible",
+      "docker",
+      "linux"
+    ],
+    "vacancies": 546
+  },
+  {
+    "size": 3,
+    "rank": 5,
+    "stack": [
+      "devops",
+      "docker",
+      "linux"
+    ],
+    "vacancies": 542
+  },
+  {
+    "size": 3,
+    "rank": 6,
+    "stack": [
+      "ansible",
+      "kubernetes",
+      "linux"
+    ],
+    "vacancies": 532
+  },
+  {
+    "size": 3,
+    "rank": 7,
+    "stack": [
+      "devops",
+      "kubernetes",
+      "linux"
+    ],
+    "vacancies": 526
+  },
+  {
+    "size": 3,
+    "rank": 8,
+    "stack": [
+      "ci/cd",
+      "docker",
+      "kubernetes"
+    ],
+    "vacancies": 435
+  },
+  {
+    "size": 3,
+    "rank": 9,
+    "stack": [
+      "bash",
+      "linux",
+      "python"
+    ],
+    "vacancies": 414
+  },
+  {
+    "size": 3,
+    "rank": 10,
+    "stack": [
+      "docker",
+      "grafana",
+      "kubernetes"
+    ],
+    "vacancies": 412
+  }
+]

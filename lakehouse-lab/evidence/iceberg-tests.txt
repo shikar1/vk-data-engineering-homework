@@ -1,0 +1,6 @@
+test_sqlite_partitions_tag_overwrite_and_time_travel (test_iceberg.IcebergTests.test_sqlite_partitions_tag_overwrite_and_time_travel) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 3.119s
+
+OK

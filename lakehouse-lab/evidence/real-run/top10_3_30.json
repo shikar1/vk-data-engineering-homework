@@ -1,0 +1,122 @@
+[
+  {
+    "stack": [
+      "docker",
+      "kubernetes",
+      "linux"
+    ],
+    "stack_size": 3,
+    "vacancies": 804,
+    "salary_count": 196,
+    "median_salary_rub": 232450.0,
+    "minimum_salary_count": 30
+  },
+  {
+    "stack": [
+      "devops",
+      "docker",
+      "kubernetes"
+    ],
+    "stack_size": 3,
+    "vacancies": 585,
+    "salary_count": 162,
+    "median_salary_rub": 250000.0,
+    "minimum_salary_count": 30
+  },
+  {
+    "stack": [
+      "ansible",
+      "docker",
+      "kubernetes"
+    ],
+    "stack_size": 3,
+    "vacancies": 552,
+    "salary_count": 115,
+    "median_salary_rub": 250000.0,
+    "minimum_salary_count": 30
+  },
+  {
+    "stack": [
+      "ansible",
+      "docker",
+      "linux"
+    ],
+    "stack_size": 3,
+    "vacancies": 546,
+    "salary_count": 119,
+    "median_salary_rub": 217500.0,
+    "minimum_salary_count": 30
+  },
+  {
+    "stack": [
+      "devops",
+      "docker",
+      "linux"
+    ],
+    "stack_size": 3,
+    "vacancies": 542,
+    "salary_count": 165,
+    "median_salary_rub": 200000.0,
+    "minimum_salary_count": 30
+  },
+  {
+    "stack": [
+      "ansible",
+      "kubernetes",
+      "linux"
+    ],
+    "stack_size": 3,
+    "vacancies": 532,
+    "salary_count": 107,
+    "median_salary_rub": 250000.0,
+    "minimum_salary_count": 30
+  },
+  {
+    "stack": [
+      "devops",
+      "kubernetes",
+      "linux"
+    ],
+    "stack_size": 3,
+    "vacancies": 526,
+    "salary_count": 136,
+    "median_salary_rub": 250000.0,
+    "minimum_salary_count": 30
+  },
+  {
+    "stack": [
+      "ci/cd",
+      "docker",
+      "kubernetes"
+    ],
+    "stack_size": 3,
+    "vacancies": 435,
+    "salary_count": 101,
+    "median_salary_rub": 240000.0,
+    "minimum_salary_count": 30
+  },
+  {
+    "stack": [
+      "bash",
+      "linux",
+      "python"
+    ],
+    "stack_size": 3,
+    "vacancies": 414,
+    "salary_count": 82,
+    "median_salary_rub": 210000.0,
+    "minimum_salary_count": 30
+  },
+  {
+    "stack": [
+      "docker",
+      "grafana",
+      "kubernetes"
+    ],
+    "stack_size": 3,
+    "vacancies": 412,
+    "salary_count": 117,
+    "median_salary_rub": 250000.0,
+    "minimum_salary_count": 30
+  }
+]

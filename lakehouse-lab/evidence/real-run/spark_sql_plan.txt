@@ -1,0 +1,17 @@
+== Parsed Logical Plan ==
+'Project [*]
++- 'UnresolvedRelation [gold_sql], [], false
+
+== Analyzed Logical Plan ==
+stack: array<string>, stack_size: int, vacancies: bigint, salary_count: bigint, median_salary_rub: double, minimum_salary_count: int
+Project [stack#10808, stack_size#10809, vacancies#10810L, salary_count#10811L, median_salary_rub#10812, minimum_salary_count#10813]
++- SubqueryAlias gold_sql
+   +- View (`gold_sql`, [stack#10808,stack_size#10809,vacancies#10810L,salary_count#10811L,median_salary_rub#10812,minimum_salary_count#10813])
+      +- RelationV2[stack#10808, stack_size#10809, vacancies#10810L, salary_count#10811L, median_salary_rub#10812, minimum_salary_count#10813] default_iceberg.org.apache.iceberg.spark.PathIdentifier@4958d321 file:///runs/20261209-051151-212/warehouse/gold/stacks/metadata/00003-38aecacb-01fd-48b6-a0e0-2a4e51c0e745.metadata.json
+
+== Optimized Logical Plan ==
+RelationV2[stack#10808, stack_size#10809, vacancies#10810L, salary_count#10811L, median_salary_rub#10812, minimum_salary_count#10813] file:///runs/20261209-051151-212/warehouse/gold/stacks/metadata/00003-38aecacb-01fd-48b6-a0e0-2a4e51c0e745.metadata.json
+
+== Physical Plan ==
+*(1) Project [stack#10808, stack_size#10809, vacancies#10810L, salary_count#10811L, median_salary_rub#10812, minimum_salary_count#10813]
++- BatchScan file:///runs/20261209-051151-212/warehouse/gold/stacks/metadata/00003-38aecacb-01fd-48b6-a0e0-2a4e51c0e745.metadata.json[stack#10808, stack_size#10809, vacancies#10810L, salary_count#10811L, median_salary_rub#10812, minimum_salary_count#10813] file:///runs/20261209-051151-212/warehouse/gold/stacks/metadata/00003-38aecacb-01fd-48b6-a0e0-2a4e51c0e745.metadata.json (branch=null) [filters=, groupedBy=] RuntimeFilters: []
